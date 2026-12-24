@@ -6,6 +6,7 @@
 # folders to use 
 # start with !
 !/nvim/
+!/neovide/
 !/tmux/
 !/zsh/
 !/lsr
