@@ -1,5 +1,7 @@
 frame = "none"
 
+neovim-bin = "/Users/jmattaa/.local/bin/nvim"
+
 [font]
 normal = ["RecMonoCasual Nerd Font"]
 size = 14
